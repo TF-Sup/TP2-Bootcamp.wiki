@@ -1,3 +1,9 @@
+## Organisation :
+Les fichiers de styles ce trouve dans 'TP2/css/.'
+Le fichier de connexion à la base de donnée "db.php" ce trouve dans 'TP2/includes/.'
+
+![image](https://github.com/user-attachments/assets/c49fb037-5869-4297-b287-d60bce29baa9)
+
 ## `db.php`
 
 **Rôle** : Ce fichier gère la connexion à la base de données et contient les fonctions réutilisables pour les opérations CRUD (Create, Read, Update, Delete) sur les contacts.
