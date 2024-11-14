@@ -4,7 +4,7 @@
 * Le fichier comprenant les fonctions "logique.php" ce trouve dans 'TP2/includes/.'
 * Les fichiers des pages ce trouve dans 'TP2/pages/.'
 
-![image](https://github.com/user-attachments/assets/c49fb037-5869-4297-b287-d60bce29baa9)
+![image](https://github.com/user-attachments/assets/79612f53-1d4e-4ef7-8755-09d6609b8ccf)
 
 ## `db.php`
 
