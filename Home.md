@@ -3,7 +3,6 @@ Cette application est une gestion de contacts simple en PHP, permettant d'ajoute
 
 Architecture du projet : [Here](https://github.com/TF-Sup/TP2-Bootcamp/wiki/Architecture-du-projet)
 
-.
 Sécurité et validation des données
 Validation des données côté serveur : Avant d'ajouter ou de modifier un contact, les données sont validées pour éviter les erreurs d'insertion. Les validations incluent la vérification du format des emails et des numéros de téléphone.
 Protection contre les injections SQL : Les requêtes préparées avec PDO sont utilisées pour toutes les opérations de base de données, empêchant ainsi les injections SQL.
