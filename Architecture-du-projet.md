@@ -1,6 +1,6 @@
 ## Organisation :
-Les fichiers de styles ce trouve dans 'TP2/css/.'
-Le fichier de connexion à la base de donnée "db.php" ce trouve dans 'TP2/includes/.'
+* Les fichiers de styles ce trouve dans 'TP2/css/.'
+* Le fichier de connexion à la base de donnée "db.php" ce trouve dans 'TP2/includes/.'
 
 ![image](https://github.com/user-attachments/assets/c49fb037-5869-4297-b287-d60bce29baa9)
 
